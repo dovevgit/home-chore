@@ -67,6 +67,7 @@ canvas#board{height:min(56svh,540px);aspect-ratio:1/2;width:auto;max-width:calc(
 .sp-skip{position:absolute;bottom:max(18px,env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:#fff;font-size:14px;font-weight:700;text-shadow:0 1px 6px rgba(0,0,0,.9)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<style id="no-tap-highlight">*{-webkit-tap-highlight-color:transparent!important}:focus:not(:focus-visible){outline:none!important}</style>
 </head>
 <body>
 <div class="splash" id="splash" role="button" tabindex="0" aria-label="פתיחת המשחק, לחץ כדי לדלג"><div class="sp-art"></div><div class="sp-skip" id="spHint">לחץ כדי להתחיל</div></div>
